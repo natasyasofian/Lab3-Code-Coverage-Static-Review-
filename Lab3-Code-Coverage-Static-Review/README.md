@@ -1,7 +1,7 @@
 
 # LAB 3 – Code Coverage & Static Code Review
 
-## Individual Lab Assignment
+
 
 ### Student Information
 
