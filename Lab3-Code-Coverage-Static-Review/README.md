@@ -1,32 +1,75 @@
 
 # LAB 3 – Code Coverage & Static Code Review
 
-**Student Name:** NURNATASYA BINTI MOHD SOFIAN
-**Matric Number:** 21001355
+## Individual Lab Assignment
 
-**University:** Universiti Teknologi PETRONAS
+### Student Information
 
-**Course:** Information Technology
+| Information | Details |
+|---|---|
+| Student Name | [Your Name] |
+| Matric Number | [Your Matric Number] |
+| University | Universiti Teknologi PETRONAS |
+| Programme | Information Technology |
+| Subject | Software Testing and Quality Assurance |
+| Assignment | Lab 3 |
 
-**Subject:** Software Testing and Quality Assurance
+---
 
-## Assignment Objective
+## 1. Introduction
 
-To identify and discuss three automation tools
-for Java code coverage, focusing on:
+This assignment discusses three automation tools
+used for Java code coverage measurement.
+
+The discussion focuses on three important
+coverage types:
 
 1. Statement Coverage
 2. Branch Coverage
 3. Path Coverage
 
-## Tools Discussed
+## 2. Learning Objectives
 
-1. JaCoCo
-2. OpenClover
-3. IntelliJ IDEA Code Coverage
+- Understand automated code coverage measurement.
+- Identify different Java code coverage tools.
+- Explain statement, branch and path coverage.
+- Compare the capabilities of different automation tools.
+- Understand the importance of code coverage in software testing.
 
-## Project Files
+## 3. Automation Tools
 
-- Report.md – Complete lab report
-- references/ – Supporting references
-- evidence/ – Screenshots and supporting evidence
+The following three tools are discussed:
+
+### 3.1 JaCoCo
+Java Code Coverage library.
+
+Official website:
+https://www.jacoco.org/jacoco/
+
+### 3.2 OpenClover
+Java and Groovy code coverage tool.
+
+Official website:
+https://openclover.org/
+
+### 3.3 IntelliJ IDEA
+Integrated Development Environment with code coverage functionality.
+
+Official website:
+https://www.jetbrains.com/idea/
+
+## 4. Project Documentation
+
+- [Complete Lab Report](Report.md)
+- References and supporting materials: references/
+- Testing evidence: evidence/
+
+## 5. Conclusion
+
+This assignment compares three Java code
+coverage automation tools and explains how
+they support software testing activities.
+
+The comparison highlights their coverage
+measurements and limitations, particularly
+regarding path coverage.
