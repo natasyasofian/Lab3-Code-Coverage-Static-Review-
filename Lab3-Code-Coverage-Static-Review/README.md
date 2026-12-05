@@ -7,8 +7,8 @@
 
 | Information | Details |
 |---|---|
-| Student Name | [Your Name] |
-| Matric Number | [Your Matric Number] |
+| Student Name | NURNATASYA BINTI MOHD SOFIAN |
+| Matric Number | 21001355 |
 | University | Universiti Teknologi PETRONAS |
 | Programme | Information Technology |
 | Subject | Software Testing and Quality Assurance |
